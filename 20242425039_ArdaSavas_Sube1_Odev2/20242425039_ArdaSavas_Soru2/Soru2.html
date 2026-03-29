@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Soru 2 - Kullanıcı Kontrolü</title>
+</head>
+<body>
+    <script>
+        let yasInput = prompt("Lütfen yaşınızı giriniz:");
+        let yas = Number(yasInput);
+
+        if (isNaN(yas)) {
+            alert("Geçerli bir yaş giriniz!");
+        } else {
+            let ogrenciMi = confirm("Öğrenci misiniz?");
+
+            if (yas < 18) {
+                alert("Reşit değilsiniz.");
+            } else if (yas >= 18 && ogrenciMi) {
+                alert("Hoşgeldiniz öğrenci!");
+            } else if (yas >= 18 && !ogrenciMi) {
+                alert("Hoşgeldiniz!");
+            }
+        }
+    </script>
+</body>
+</html>
